@@ -34,7 +34,7 @@ Giblings networking is separate from GeoFS native multiplayer; it does not write
 
 ## Installation
 
-1. Disable older Giblings alpha/development scripts. Running two versions at once is a very effective way to create possessed Giblings.
+1. Disable older Giblings scripts. Running two versions at once is a very effective way to create possessed Giblings.
 2. Open your userscript manager and create a new userscript.
 3. Paste the complete contents of `Giblings_1.0.2_Public.user.js` and save it.
 4. Open/reload **GeoFS 3.9**.
@@ -64,17 +64,6 @@ Giblings networking is separate from GeoFS native multiplayer; it does not write
 
 Forward movement can follow your final view direction, including tracked head yaw. A subtle local camera head-bob is added while walking and sprinting without changing your authoritative multiplayer position.
 
-## The Gibling
-
-The public Gibling is intentionally recognizable and intentionally ridiculous:
-
-- one large opaque body sphere
-- one smaller floating head sphere
-- two black eyes
-- **one sphere per arm**
-- a player colour generated from the available GeoFS multiplayer ID, with a persistent Giblings ID as fallback
-
-Your own body and head stay hidden in first person, while your arm balls remain visible so you can see what you're doing.
 
 ## Head + arm tracking
 
@@ -98,13 +87,8 @@ Your passenger camera follows the remote aircraft while keeping an independent l
 
 `Alt + N` joins the Giblings public P2P layer. Compatible clients can share Gibling presence, position/state, colour, display name, head direction, compact arm pose and marshalling state.
 
-### 1.0.2 multiplayer recovery
 
-Version 1.0.2 hardens multiplayer presence against temporary packet gaps, background-tab throttling and reconnects. Remote Giblings now move through ACTIVE, STALE and DISCONNECTED recovery states instead of being permanently deleted after a short timeout. A low-rate heartbeat, periodic host snapshots, reliable PeerJS data transport, immediate reconnect re-announcement and persistent-ID migration allow a returning Gibling to recover without reloading GeoFS or toggling the network off and on.
-
-The **SOCIAL** tab contains Giblings text chat and proximity voice. This is separate from GeoFS chat.
-
-## Proximity voice
+## Proximity voice (PRE ALPHA)
 
 Voice is **off by default** and requires explicit microphone permission.
 
@@ -156,5 +140,3 @@ Start by disabling every older Giblings userscript and reloading GeoFS. Check `F
 ## Version
 
 Current public build: **Giblings 1.0.2**.
-
-The earlier 2.x–5.x numbered builds were development/alpha builds. The public version line was intentionally reset for the first public release.
