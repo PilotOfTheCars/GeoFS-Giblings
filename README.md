@@ -1,4 +1,4 @@
-# Giblings|A Canada Driven Project
+# Giblings | A Canada Driven Project
 
 **Get out of the cockpit.**
 
